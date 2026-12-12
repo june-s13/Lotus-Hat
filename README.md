@@ -12,8 +12,8 @@ process/system explorer, a PE inspector, a detection lab, and a playbook runner.
 It began as "Lotus Injector," a DLL injector I first built as a college project
 in 2024, and grew into a full kit with the injector as just one module.
 
-[![CI](https://github.com/june-s13/Lotus-Injector/actions/workflows/ci.yml/badge.svg)](https://github.com/june-s13/Lotus-Injector/actions/workflows/ci.yml)
-[![Release](https://github.com/june-s13/Lotus-Injector/actions/workflows/release.yml/badge.svg)](https://github.com/june-s13/Lotus-Injector/releases)
+[![CI](https://github.com/junaid-io/Lotus-Hat/actions/workflows/ci.yml/badge.svg)](https://github.com/junaid-io/Lotus-Hat/actions/workflows/ci.yml)
+[![Release](https://github.com/junaid-io/Lotus-Hat/actions/workflows/release.yml/badge.svg)](https://github.com/junaid-io/Lotus-Hat/releases)
 [![C++20](https://img.shields.io/badge/engine-C%2B%2B20-00599C?logo=cplusplus)](https://en.cppreference.com/w/cpp/20)
 [![.NET 8 WPF](https://img.shields.io/badge/shell-.NET%208%20WPF-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20x86-0078D6?logo=windows)](#building)
@@ -85,7 +85,7 @@ credential theft, C2, persistence, payload generation, EDR unhooking — see
 
 ## Install
 
-**Grab the installer** from the [Releases](https://github.com/june-s13/Lotus-Injector/releases)
+**Grab the installer** from the [Releases](https://github.com/junaid-io/Lotus-Hat/releases)
 page — CI builds `LotusHat-Setup.exe` on every tagged version (unsigned, so
 SmartScreen may warn on first run). Or build from source:
 
@@ -96,8 +96,8 @@ Ninja, the [.NET 8 SDK](https://dotnet.microsoft.com/), and
 [vcpkg](https://github.com/microsoft/vcpkg).
 
 ```powershell
-git clone https://github.com/june-s13/Lotus-Injector.git
-cd Lotus-Injector
+git clone https://github.com/junaid-io/Lotus-Hat.git
+cd Lotus-Hat
 $env:VCPKG_ROOT = "C:\vcpkg"
 
 # 1) native engine -> build/x64/bin/Release/LotusHatCore.dll (+ CLI, demo DLL)
@@ -165,7 +165,7 @@ More in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [CHANGELOG.md](CHANGELO
 
 ## License & credits
 
-MIT © 2024–2026 june-s13. See [LICENSE](LICENSE). Techniques are drawn from
+MIT © 2024–2026 junaid-io. See [LICENSE](LICENSE). Techniques are drawn from
 public Windows-internals and malware-analysis literature. Built with
 [spdlog](https://github.com/gabime/spdlog),
 [nlohmann/json](https://github.com/nlohmann/json),

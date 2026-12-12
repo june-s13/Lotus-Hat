@@ -3,7 +3,7 @@
   "name": "lotus-injector",
   "version": "2.0.0",
   "description": "A modern DLL injection framework for authorized security research.",
-  "homepage": "https://github.com/june-s13/Lotus-Injector",
+  "homepage": "https://github.com/junaid-io/Lotus-Hat",
   "license": "MIT",
   "supports": "windows",
   "dependencies": [

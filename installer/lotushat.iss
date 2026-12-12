@@ -21,8 +21,8 @@
 AppId={{A6E6B6F2-0C2B-4F1E-9E8E-10D5E7C1A2B0}
 AppName=LotusHat
 AppVersion={#AppVersion}
-AppPublisher=june-s13
-AppPublisherURL=https://github.com/june-s13/Lotus-Injector
+AppPublisher=junaid-io
+AppPublisherURL=https://github.com/junaid-io/Lotus-Hat
 DefaultDirName={autopf}\LotusHat
 DefaultGroupName=LotusHat
 DisableProgramGroupPage=yes

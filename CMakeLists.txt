@@ -17,7 +17,7 @@ endif()
 project(LotusHat
     VERSION 2.0.0
     DESCRIPTION "A modular toolkit for authorized offensive security research"
-    HOMEPAGE_URL "https://github.com/june-s13/Lotus-Injector"
+    HOMEPAGE_URL "https://github.com/junaid-io/Lotus-Hat"
     LANGUAGES CXX)
 
 # ---------------------------------------------------------------------------

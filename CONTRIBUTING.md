@@ -7,8 +7,8 @@ coding standards, and the scope boundaries the project keeps.
 
 ```powershell
 # Prerequisites: Visual Studio 2022 (Desktop C++), CMake 3.21+, Ninja, vcpkg.
-git clone https://github.com/june-s13/Lotus-Injector.git
-cd Lotus-Injector
+git clone https://github.com/junaid-io/Lotus-Hat.git
+cd Lotus-Hat
 $env:VCPKG_ROOT = "C:\path\to\vcpkg"
 cmake --preset x64
 cmake --build --preset x64-release
